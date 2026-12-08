@@ -2,7 +2,7 @@
 
 Verdant explores a niche in adult entertainment that brings together plant-based cooking and food fetish content. The project introduces the concept and invites interested viewers to join a waiting list.
 
-![Verdant homepage](public/readmescreen.png)
+![Verdant homepage](public/image.png)
 
 ## Development
 
