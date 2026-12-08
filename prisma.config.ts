@@ -1,9 +1,19 @@
+import "dotenv/config";
 import { definePrismaConfig } from "prisma/config";
+import { defineConfig as ormConfig } from "@prisma/orm-postgres/config";
+import { defineConfig as composer } from "@prisma/composer/config";
+import { prismaCloud, prismaState } from "@prisma/composer-prisma-cloud/control";
+import { nextjsBuild } from "@prisma/composer/nextjs/control";
 
 export default definePrismaConfig({
-  service: {
-    // Keep native modules in place when a local Next.js server is using them.
-    install: "npm install --no-save --no-audit --no-fund",
-    build: "npm run build && node scripts/prepare-standalone.mjs",
-  },
+  orm: ormConfig({
+    contract: "./src/prisma/contract.prisma",
+    db: { connection: process.env.DATABASE_URL ?? "" },
+    migrations: { dir: "migrations" },
+  }),
+  composer: composer({
+    entry: "./module.mjs",
+    extensions: [prismaCloud(), nextjsBuild()],
+    state: prismaState(),
+  }),
 });

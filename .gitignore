@@ -44,3 +44,5 @@ next-env.d.ts
 /.prisma/
 .prisma/
 /private-media/
+.prisma-composer/
+.alchemy/
