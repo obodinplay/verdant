@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "VERDANT",
-  description: " — Plant-Based Food Fetish.",
+  description: "Pleasure, naturally.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -25,16 +25,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="relative isolate flex min-h-screen flex-col items-center justify-center font-sans">
-        <video
-          className="absolute inset-0 -z-20 h-full w-full object-cover"
-          src="https://cdn.imgchest.com/files/898aa3c76823.mp4"
-          autoPlay
-          loop
-          muted
-          playsInline
-          aria-hidden="true"
-        />
-        <div className="absolute inset-0 -z-10 bg-black/45" aria-hidden="true" />
+        <div className="botanical-background fixed inset-0 -z-20 overflow-hidden" aria-hidden="true">
+          <video
+            className="h-full w-full object-cover motion-reduce:hidden"
+            src="/verdant-satin.mp4"
+            poster="/verdant-satin-poster.jpg"
+            autoPlay
+            loop
+            muted
+            playsInline
+          />
+          <div className="absolute inset-0 bg-black/45" />
+        </div>
         <Image
           src="/logo1.png"
           alt="Verdant"

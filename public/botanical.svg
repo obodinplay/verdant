@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#526842"/><stop offset="1" stop-color="#14271b"/></radialGradient>
+    <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#829662"/><stop offset="1" stop-color="#1a3826"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1600v1000H0z"/>
+  <g fill="url(#leaf)" stroke="#9cae7d" stroke-opacity=".35" stroke-width="3" opacity=".8">
+    <path d="M1180 1040C1150 740 1260 430 1510 100c-40 300-125 687-330 940Z"/>
+    <path d="M1450 880C1280 760 1180 570 1190 360c180 100 270 285 260 520Z"/>
+    <path d="M1270 1020c-240-95-380-255-410-460 205 45 365 195 410 460Z"/>
+    <path d="M1510 1010c-80-240-40-465 110-655 45 240 10 465-110 655Z"/>
+    <path d="M-30 320C60 180 190 100 390 100 300 235 160 310-30 320Z"/>
+    <path d="M-20 440C110 375 230 385 370 475 210 520 80 500-20 440Z"/>
+  </g>
+  <g fill="none" stroke="#afbd8c" stroke-opacity=".25" stroke-width="3">
+    <path d="M1180 1040c75-330 190-620 330-940M1450 880c-50-210-125-380-260-520M1270 1020c-115-210-240-345-410-460M1510 1010c20-245 60-455 110-655M0 320c150-120 250-175 390-220M0 440c150-20 255 0 370 35"/>
+  </g>
+</svg>

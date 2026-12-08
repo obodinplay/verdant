@@ -24,3 +24,10 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.botanical-background {
+  background-color: #13251b;
+  background-image: url("/verdant-satin-poster.jpg");
+  background-position: center;
+  background-size: cover;
+}

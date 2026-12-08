@@ -2,28 +2,34 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-      <main className="relative z-10 flex min-h-screen w-full max-w-3xl flex-col items-center justify-between px-16 py-32 sm:items-start">
-
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          
-          <h1 className="max-w-xl text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-           Plant based food fetish. Only 18+
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-      
-            </code>{" "}
-          </h1>
-          <h3>Her pussy touches the food while she cooks, eat it if you like</h3>
-        </div>
-
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <Link
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="/register"
-          >
-            Waiting list
-          </Link>
-          
-        </div>
+    <>
+      <Link
+        className="absolute right-4 top-4 z-20 inline-flex min-h-11 items-center justify-center rounded-full border border-white/70 bg-black/50 px-5 text-sm font-medium text-white transition-colors hover:bg-black/70 sm:right-6 sm:top-6"
+        href="/creators"
+      >
+        For creators
+      </Link>
+      <main className="relative z-10 flex min-h-screen w-full max-w-3xl flex-col items-center justify-center px-6 py-32 text-center text-white sm:items-start sm:px-16 sm:text-left">
+        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-lime-200">
+          Welcome to Verdant
+        </p>
+        <h1 className="mt-5 text-4xl font-semibold tracking-tight sm:text-5xl">
+          Pleasure, naturally.
+        </h1>
+        <p className="mt-5 max-w-md text-base leading-7 text-white/80">
+          Age verification is required to enter.
+        </p>
+        <button
+          className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-white/70 px-7 text-sm font-semibold text-zinc-900 disabled:cursor-not-allowed"
+          disabled
+          aria-describedby="verification-status"
+        >
+          Verify age
+        </button>
+        <p id="verification-status" className="mt-3 text-sm text-white/80">
+          Age verification is temporarily unavailable.
+        </p>
       </main>
+    </>
   );
 }
