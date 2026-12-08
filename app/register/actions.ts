@@ -1,6 +1,6 @@
 "use server";
 
-import { prisma } from "@/lib/prisma";
+import service from "../../service.mts";
 
 export type RegistrationState = {
   status: "idle" | "invalid" | "error" | "success";
@@ -21,7 +21,11 @@ export async function registerEmail(
   }
 
   try {
-    await prisma.user.createMany({ data: { email }, skipDuplicates: true });
+    const { db } = service.load();
+    const existing = await db.client.orm.public.User.where({ email }).first();
+    if (existing === null) {
+      await db.client.orm.public.User.create({ email });
+    }
     return { status: "success", email: "" };
   } catch {
     return { status: "error", email };
